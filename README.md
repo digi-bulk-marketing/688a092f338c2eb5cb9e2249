@@ -1,9 +1,14 @@
 # WAbotso Button Sender
 
-- Rebranding ID: 688a092f338c2eb5cb9e2249
-- User ID: 688a07f4338c2eb5cb9de5bc
-- App name: WAbotso Button Sender
-- Product name: Button Sender
+WAbotso Button Sender by Digital Suvidha Pvt. Ltd..
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/de0ebaa7-9754-4911-a10e-9bde75e2e7a2.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/de0ebaa7-9754-4911-a10e-9bde75e2e7a2.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/688a092f338c2eb5cb9e2249/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **WAbotso Button Sender** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/688a092f338c2eb5cb9e2249/releases/latest) and reinstall.
